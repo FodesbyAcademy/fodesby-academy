@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mathématiques – Digital Academy</title>
+<style>
+:root{--vert:#1b5e35;--vert-clair:#e5f2e8;--fond:#f1f6f2;--texte:#1f2a24;--gris:#5d6b63;--bord:#d9e5dc}
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--fond);color:var(--texte);line-height:1.55}
+nav{display:flex;gap:1.5rem;overflow-x:auto;padding:1rem 1.25rem;background:#fff;border-bottom:1px solid var(--bord);white-space:nowrap}
+nav a{color:var(--vert);font-weight:700;text-decoration:none}
+nav a[aria-current]{border-bottom:3px solid var(--vert)}
+main{max-width:760px;margin:0 auto;padding:1.25rem}
+.hero{background:#e0f0e5;border-radius:28px;padding:1.5rem}
+.hero h1{margin:0 0 .5rem;color:var(--vert);font-size:1.9rem}
+.hero p{margin:0;font-size:1.05rem}
+h2.titre{color:var(--vert);margin:2rem 0 1rem;font-size:1.4rem}
+details{background:#fff;border:1px solid var(--bord);border-radius:22px;margin-bottom:1rem;overflow:hidden}
+summary{cursor:pointer;padding:1rem 1.25rem;display:flex;align-items:center;justify-content:space-between;gap:.75rem;font-weight:700;color:var(--vert);list-style:none}
+summary::-webkit-details-marker{display:none}
+summary small{display:block;font-weight:400;color:var(--gris)}
+.badge{flex:none;font-size:.8rem;font-weight:700;padding:.25rem .7rem;border-radius:999px;background:var(--vert-clair);color:var(--vert)}
+.badge.attente{background:#f0f0ec;color:var(--gris)}
+.contenu{padding:0 1.25rem 1.25rem}
+ol{margin:0 0 1rem;padding-left:1.4rem}
+li{padding:.15rem 0}
+.bouton{display:inline-block;padding:.7rem 1.4rem;border-radius:16px;background:var(--vert-clair);color:var(--vert);font-weight:700;text-decoration:none}
+.bouton:focus-visible,summary:focus-visible,nav a:focus-visible{outline:3px solid var(--vert);outline-offset:2px}
+.bouton[aria-disabled="true"]{color:var(--gris);background:#f0f0ec;pointer-events:none}
+footer{text-align:center;color:var(--gris);padding:1.5rem;font-size:.9rem}
+</style>
+</head>
+<body>
+<nav>
+  <a href="index.html">Accueil</a>
+  <a href="index.html">Formations</a>
+  <a href="mathematiques.html" aria-current="page">Matières</a>
+  <a href="index.html">Bibliothèque</a>
+</nav>
+
+<main>
+  <section class="hero">
+    <h1>Mathématiques</h1>
+    <p>Six parties : cours détaillés, exemples et exercices corrigés pas à pas. Touche une partie pour voir ses chapitres.</p>
+  </section>
+
+  <h2 class="titre">Programme</h2>
+
+  <details open>
+    <summary><span>I. Nombres complexes<small>12 chapitres</small></span><span class="badge">En ligne</span></summary>
+    <div class="contenu">
+      <ol>
+        <li>Définition et propriétés. Interprétation graphique</li>
+        <li>Opérations dans ℂ</li>
+        <li>Conjugué d'un complexe</li>
+        <li>Module et argument d'un complexe</li>
+        <li>Forme trigonométrique d'un complexe</li>
+        <li>Forme polaire d'un complexe</li>
+        <li>Forme exponentielle</li>
+        <li>Formules de Moivre – Formules d'Euler</li>
+        <li>Équations dans ℂ</li>
+        <li>Complexes et configurations géométriques du plan</li>
+        <li>Complexes et lieux géométriques</li>
+        <li>Complexes et transformations géométriques du plan</li>
+      </ol>
+      <a class="bouton" href="nombres-complexes.html">Ouvrir le cours</a>
+    </div>
+  </details>
+
+  <details>
+    <summary><span>II. Fonctions numériques<small>5 chapitres</small></span><span class="badge attente">À venir</span></summary>
+    <div class="contenu">
+      <ol>
+        <li>Généralités sur les fonctions numériques</li>
+        <li>Limites</li>
+        <li>Continuité</li>
+        <li>Dérivation</li>
+        <li>Étude de fonction</li>
+      </ol>
+      <a class="bouton" href="maths-fonctions-numeriques.html" aria-disabled="true">Bientôt disponible</a>
+    </div>
+  </details>
+
+  <details>
+    <summary><span>III. Suites numériques<small>5 chapitres</small></span><span class="badge attente">À venir</span></summary>
+    <div class="contenu">
+      <ol>
+        <li>Généralités sur les suites numériques</li>
+        <li>Convergence d'une suite</li>
+        <li>Suites majorées, minorées et bornées</li>
+        <li>Suites arithmétiques</li>
+        <li>Suites géométriques</li>
+      </ol>
+      <a class="bouton" href="maths-suites-numeriques.html" aria-disabled="true">Bientôt disponible</a>
+    </div>
+  </details>
+
+  <details>
+    <summary><span>IV. Primitives, intégrales, calculs d'aires<small>3 chapitres</small></span><span class="badge attente">À venir</span></summary>
+    <div class="contenu">
+      <ol>
+        <li>Primitives</li>
+        <li>Intégrales</li>
+        <li>Calculs d'aires</li>
+      </ol>
+      <a class="bouton" href="maths-integrales.html" aria-disabled="true">Bientôt disponible</a>
+    </div>
+  </details>
+
+  <details>
+    <summary><span>V. Fonction exponentielle<small>7 chapitres</small></span><span class="badge attente">À venir</span></summary>
+    <div class="contenu">
+      <ol>
+        <li>Définition</li>
+        <li>Conséquences</li>
+        <li>Ensemble de définition</li>
+        <li>Propriétés</li>
+        <li>Limites remarquables</li>
+        <li>Dérivées remarquables</li>
+        <li>Étude de la fonction x ↦ eˣ</li>
+      </ol>
+      <a class="bouton" href="maths-exponentielle.html" aria-disabled="true">Bientôt disponible</a>
+    </div>
+  </details>
+
+  <details>
+    <summary><span>VI. Dénombrement, probabilités, loi binomiale<small>5 chapitres</small></span><span class="badge attente">À venir</span></summary>
+    <div class="contenu">
+      <ol>
+        <li>Dénombrement</li>
+        <li>Probabilité</li>
+        <li>Variable aléatoire</li>
+        <li>Loi binomiale</li>
+        <li>Épreuve de Bernoulli</li>
+      </ol>
+      <a class="bouton" href="maths-probabilites.html" aria-disabled="true">Bientôt disponible</a>
+    </div>
+  </details>
+</main>
+
+<footer>Digital Academy – Le savoir accessible à tous.</footer>
+</body>
+</html>
