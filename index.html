@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="fr">
 <head>
@@ -7,50 +6,62 @@
 <meta name="theme-color" content="#14532d">
 <title>FODESBY DIGITAL ACADEMY</title>
 <style>
+:root{--green:#14532d;--green2:#19834a;--pale:#e6f4e9;--bg:#f4f8f5;--ink:#18352a;--muted:#64756a;--line:#dce7df}
 *{box-sizing:border-box}
-body{margin:0;font-family:Arial,sans-serif;background:#f4f8f5;color:#18352a}
-header{background:#14532d;color:white;padding:27px 18px;text-align:center}
-header h1{margin:0;font-size:27px}
-header p{margin:12px 0 0;color:#d1fae5}
-nav{background:#fff;padding:12px;display:flex;gap:9px;overflow-x:auto;position:sticky;top:0;z-index:5;border-bottom:1px solid #ddd}
-nav a{color:#14532d;text-decoration:none;font-weight:bold;white-space:nowrap;padding:8px}
-main{max-width:1000px;margin:auto;padding:20px}
-.welcome{background:#e1f2e6;padding:23px;border-radius:16px;margin-bottom:22px}
-h2{color:#14532d}
-.search{width:100%;padding:15px;border:1px solid #cbd5ce;border-radius:12px;font-size:16px;margin:10px 0 22px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:13px}
-.card{background:white;padding:18px;border-radius:14px;border:1px solid #e1e9e3;box-shadow:0 2px 7px #00000008}
-.card h3{margin:5px 0;color:#14532d}
-button{background:#19834a;color:white;border:0;border-radius:10px;padding:12px 15px;font-weight:bold;font-size:14px;cursor:pointer}
-button:hover{background:#14532d}
-.level button,.subject button{width:100%;text-align:left;background:#e6f4e9;color:#14532d;margin-top:8px}
-section{margin:32px 0}
-.panel{background:white;padding:20px;border-radius:16px;margin-top:15px}
-.hidden{display:none}
-.item{padding:12px;border-bottom:1px solid #e5e7eb}
-.item:last-child{border:0}
-footer{background:#14532d;color:white;text-align:center;padding:25px;margin-top:40px}
-small{color:#64756a}
-a{color:#19834a}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.55}
+header{background:linear-gradient(135deg,#14532d,#19834a);color:white;padding:28px 18px;text-align:center}
+header h1{margin:0;font-size:clamp(23px,5vw,34px)}
+header p{margin:8px 0 0;color:#d1fae5}
+nav{background:#fff;padding:10px 12px;display:flex;gap:8px;overflow-x:auto;position:sticky;top:0;z-index:5;border-bottom:1px solid var(--line)}
+nav a{color:var(--green);text-decoration:none;font-weight:bold;white-space:nowrap;padding:9px 11px;border-radius:9px}
+nav a:hover{background:var(--pale)}
+main{max-width:1100px;margin:auto;padding:18px}
+section{margin:28px 0}
+h2{color:var(--green);line-height:1.25}
+.welcome,.panel{background:#fff;padding:21px;border-radius:16px;border:1px solid var(--line);box-shadow:0 2px 8px #00000008}
+.welcome{background:#e1f2e6}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:13px}
+.card{background:white;padding:17px;border-radius:14px;border:1px solid var(--line);box-shadow:0 2px 7px #00000008}
+.card h3{margin:5px 0;color:var(--green)}
+button{background:var(--green2);color:white;border:0;border-radius:10px;padding:11px 15px;font-weight:bold;font-size:14px;cursor:pointer}
+button:hover{background:var(--green)}
+button.secondary{background:var(--pale);color:var(--green)}
+button.secondary:hover{background:#d1ead8}
+.level button,.subject button{width:100%;margin-top:8px}
+.search{width:100%;padding:14px;border:1px solid #cbd5ce;border-radius:12px;font-size:16px;margin:8px 0 18px}
+small,.muted{color:var(--muted)}
+.hidden{display:none!important}
+#details{scroll-margin-top:75px}
+.detail-head{display:flex;gap:12px;align-items:flex-start;justify-content:space-between;flex-wrap:wrap}
+.resource-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin-top:16px}
+.resource{background:#f8fbf8;border:1px solid var(--line);border-radius:12px;padding:15px}
+.resource h3{margin:0 0 8px;color:var(--green);font-size:17px}
+.lesson{background:white;border:1px solid var(--line);border-radius:12px;padding:16px;margin:12px 0}
+.lesson h3{margin-top:0;color:var(--green)}
+.lesson p{margin:8px 0}
+.formula{background:#f0f7f1;border-left:4px solid var(--green2);padding:11px 13px;border-radius:7px;font-weight:bold;margin:10px 0}
+.example{background:#fffaf0;border-left:4px solid #d69e28;padding:11px 13px;border-radius:7px;margin:10px 0}
+.question{padding:13px;border:1px solid var(--line);border-radius:10px;margin:12px 0;background:#fff}
+.question label{display:block;margin:7px 0;cursor:pointer}
+.feedback{font-weight:bold;margin-top:8px}
+footer{background:var(--green);color:white;text-align:center;padding:25px;margin-top:40px}
+footer small{color:#d1fae5}
+.pill{display:inline-block;background:var(--pale);color:var(--green);padding:4px 9px;border-radius:30px;font-size:12px;font-weight:bold}
+.empty{padding:18px;background:#fff;border:1px dashed #b8c9bd;border-radius:12px}
+@media(max-width:600px){main{padding:13px}.welcome,.panel{padding:16px}nav a{padding:8px;font-size:13px}}
 </style>
 </head>
 <body>
-
 <header>
 <h1>🎓 FODESBY DIGITAL ACADEMY</h1>
 <p>L'excellence éducative à portée de clic.</p>
 <p>Apprendre • Comprendre • Réussir</p>
 </header>
-
 <nav>
-<a href="#accueil">Accueil</a>
-<a href="#niveaux">Formations</a>
-<a href="#matieres">Matières</a>
-<a href="#bibliotheque">Bibliothèque</a>
-<a href="#evaluations">Évaluations</a>
-<a href="#contact">Contact</a>
+<a href="#accueil">Accueil</a><a href="#niveaux">Formations</a><a href="#matieres">Matières</a>
+<a href="#bibliotheque">Bibliothèque</a><a href="#evaluations">Évaluations</a><a href="#contact">Contact</a>
 </nav>
-
 <main>
 <section id="accueil" class="welcome">
 <h2>Bienvenue à FODESBY DIGITAL ACADEMY !</h2>
@@ -71,61 +82,42 @@ a{color:#19834a}
 
 <section id="matieres">
 <h2>🔬 Explorer les matières</h2>
-<input class="search" id="search" placeholder="Rechercher une matière..." oninput="searchSubjects()">
+<input class="search" id="search" placeholder="Rechercher une matière ou un niveau..." oninput="searchSubjects()">
 <div id="subjects" class="grid"></div>
 </section>
 
 <section id="details" class="panel hidden">
-<button onclick="closeDetails()">← Retour</button>
-<h2 id="detailTitle"></h2>
-<p id="detailDesc"></p>
-<div id="resources"></div>
+<div class="detail-head"><div><span class="pill" id="detailLevel"></span><h2 id="detailTitle"></h2><p id="detailDesc"></p></div><button class="secondary" onclick="closeDetails()">← Retour aux matières</button></div>
+<div id="resources" class="resource-grid"></div>
+<div id="lessonArea"></div>
 </section>
 
 <section id="bibliotheque">
 <h2>📚 Bibliothèque numérique</h2>
 <div class="grid">
-<div class="card"><h3>📄 Cours PDF</h3><p>Fiches et supports pédagogiques.</p></div>
-<div class="card"><h3>✍️ Travaux dirigés</h3><p>Exercices et applications.</p></div>
-<div class="card"><h3>📖 Corrections</h3><p>Solutions et méthodes détaillées.</p></div>
+<div class="card"><h3>📄 Cours et leçons</h3><p>Des notions expliquées, des définitions et des exemples d'application.</p></div>
+<div class="card"><h3>✍️ Travaux dirigés</h3><p>Des exercices pour appliquer les notions étudiées.</p></div>
+<div class="card"><h3>📖 Corrections</h3><p>Des réponses expliquées étape par étape lorsqu'elles sont proposées.</p></div>
 </div>
-<p><small>Les documents seront ajoutés progressivement.</small></p>
-</section>
-
-<section id="videos">
-<h2>🎬 Vidéothèque</h2>
-<div class="panel">Des vidéos de cours et des explications seront publiées progressivement.</div>
+<p><small>Les contenus sont enrichis progressivement. Les leçons actuellement disponibles sont signalées dans chaque matière.</small></p>
 </section>
 
 <section id="evaluations">
 <h2>✅ Évaluations et QCM</h2>
-<div class="grid">
-<div class="card"><h3>QCM</h3><p>Entraînement interactif.</p></div>
-<div class="card"><h3>Examens blancs</h3><p>Préparation aux examens.</p></div>
-<div class="card"><h3>Auto-évaluation</h3><p>Tester ses connaissances.</p></div>
-</div>
+<div class="panel"><p>Les QCM intégrés aux leçons permettent de vérifier immédiatement les réponses. Choisis une matière dans la rubrique « Matières » pour commencer.</p><button onclick="document.getElementById('matieres').scrollIntoView()">Choisir une matière</button></div>
 </section>
 
 <section id="applications">
 <h2>🧪 Applications pédagogiques</h2>
-<div class="panel">Outils scientifiques, calculateurs et simulations seront progressivement intégrés.</div>
+<div class="panel"><p>Des outils scientifiques, calculateurs et simulations seront ajoutés progressivement.</p></div>
 </section>
 
 <section id="contact">
 <h2>📩 Contact</h2>
-<div class="panel">
-<p><strong>FODESBY DIGITAL ACADEMY</strong></p>
-<p>Une initiative dédiée à l'excellence éducative.</p>
-<p>Contact : informations à compléter.</p>
-</div>
+<div class="panel"><p><strong>FODESBY DIGITAL ACADEMY</strong></p><p>Une initiative dédiée à l'excellence éducative.</p><p>Contact : informations à compléter.</p></div>
 </section>
 </main>
-
-<footer>
-<strong>FODESBY DIGITAL ACADEMY</strong>
-<p>L'excellence éducative à portée de clic.</p>
-<small>© 2026 FODESBY DIGITAL ACADEMY</small>
-</footer>
+<footer><strong>FODESBY DIGITAL ACADEMY</strong><p>L'excellence éducative à portée de clic.</p><small>© 2026 FODESBY DIGITAL ACADEMY</small></footer>
 
 <script>
 const data={
@@ -136,61 +128,107 @@ const data={
 "Formation professionnelle":["Informatique","Électricité","Électronique","Maintenance","Agriculture","Transformation agroalimentaire","Entrepreneuriat","Comptabilité","Gestion","Techniques de laboratoire","Bureautique","Communication"]
 };
 
+const lessons={
+"Mathématiques":[
+{title:"Les équations du premier degré",body:`<p><b>Objectif :</b> résoudre une équation où l'inconnue apparaît à la puissance 1.</p><p>Une équation est une égalité contenant une ou plusieurs inconnues. Résoudre une équation consiste à trouver la valeur de l'inconnue qui rend l'égalité vraie.</p><div class="formula">ax + b = 0, avec a ≠ 0  ⟹  x = −b/a</div><p><b>Méthode :</b> regrouper les termes contenant x d'un côté et les nombres de l'autre, puis diviser par le coefficient de x.</p><div class="example"><b>Exemple :</b> 3x + 5 = 17<br>3x = 17 − 5 = 12<br>x = 12/3 = 4.</div>`,quiz:[["La solution de 2x + 6 = 14 est :",["2","4","10"],1,"2x = 8 donc x = 4."],["Dans 5x = 20, on divise les deux membres par :",["5","20","25"],0,"x = 20/5 = 4."]]},
+{title:"Les fonctions : notion et image",body:`<p>Une fonction associe à chaque nombre x de son ensemble de définition un unique nombre appelé image de x.</p><div class="formula">Pour f(x) = 2x + 3, l'image de 4 est f(4) = 2 × 4 + 3 = 11.</div><p>On note f(4) l'image de 4. Un antécédent de y est un nombre x tel que f(x) = y.</p>`,quiz:[["Si f(x)=3x−1, quelle est l'image de 2 ?",["5","6","7"],0,"f(2)=3×2−1=5."]]}
+],
+"Physique":[
+{title:"Le mouvement circulaire",body:`<p>Un point est en mouvement circulaire lorsque sa trajectoire est un cercle ou un arc de cercle.</p><p>La période T est la durée d'un tour complet. La fréquence f est le nombre de tours par seconde.</p><div class="formula">f = 1/T ;  ω = 2π/T = 2πf</div><p>Dans le mouvement circulaire uniforme, la valeur de la vitesse est constante, mais sa direction change continuellement.</p><div class="formula">v = ωR</div><p>Unités : T en seconde (s), f en hertz (Hz), ω en rad/s, R en mètre (m) et v en m/s.</p>`,quiz:[["L'unité de la fréquence est :",["Le hertz","Le newton","Le joule"],0,"La fréquence s'exprime en hertz (Hz)."],["La relation entre fréquence et période est :",["f=T","f=1/T","f=2T"],1,"La fréquence est l'inverse de la période."]]},
+{title:"La loi d'Ohm",body:`<p>Pour un conducteur ohmique à température constante, la tension U à ses bornes est proportionnelle à l'intensité I du courant.</p><div class="formula">U = R × I</div><p>U s'exprime en volts (V), I en ampères (A) et R en ohms (Ω).</p><div class="example"><b>Exemple :</b> si R = 4 Ω et I = 2 A, alors U = 4 × 2 = 8 V.</div>`,quiz:[["Une résistance de 3 Ω est traversée par 2 A. La tension vaut :",["1,5 V","5 V","6 V"],2,"U = R × I = 3 × 2 = 6 V."]]}
+],
+"Chimie":[
+{title:"La quantité de matière",body:`<p>La quantité de matière n mesure le nombre d'entités chimiques présentes dans un échantillon. Son unité est la mole (mol).</p><div class="formula">n = m/M</div><p>m est la masse en grammes et M la masse molaire en g/mol.</p><div class="example"><b>Exemple :</b> pour 18 g d'eau et M(H₂O)=18 g/mol, n=18/18=1 mol.</div>`,quiz:[["La quantité de matière s'exprime en :",["gramme","mole","litre"],1,"L'unité SI de quantité de matière est la mole."],["Pour calculer n à partir de m et M, on utilise :",["n=m×M","n=M/m","n=m/M"],2,"On divise la masse par la masse molaire."]]}
+],
+"SVT":[
+{title:"La cellule : unité fondamentale du vivant",body:`<p>La cellule est l'unité structurale et fonctionnelle de base des êtres vivants. Certains organismes sont constitués d'une seule cellule, d'autres de nombreuses cellules.</p><p>La membrane plasmique délimite la cellule et contrôle les échanges. Le cytoplasme contient les organites. Chez les cellules eucaryotes, le noyau renferme l'essentiel de l'information génétique.</p><p>Les cellules végétales possèdent notamment une paroi, une grande vacuole et, dans les organes photosynthétiques, des chloroplastes.</p>`,quiz:[["Quelle structure délimite la cellule ?",["La membrane plasmique","Le ribosome","Le nucléole"],0,"La membrane plasmique délimite la cellule et régule les échanges."]]}
+],
+"Chimie alimentaire":[
+{title:"Introduction à la chimie alimentaire",body:`<p>La chimie alimentaire étudie la composition, les propriétés et les transformations chimiques des aliments.</p><p>Elle s'intéresse notamment à l'eau, aux glucides, aux lipides, aux protéines, aux vitamines, aux minéraux et aux additifs autorisés.</p><p>Ces connaissances contribuent à comprendre la qualité nutritionnelle, la conservation et les changements qui peuvent survenir pendant la transformation et le stockage.</p><div class="example"><b>Exemple :</b> mesurer la teneur en eau d'un produit aide à étudier sa stabilité pendant le stockage.</div>`,quiz:[["La chimie alimentaire étudie principalement :",["Les matériaux de construction","La composition et les transformations des aliments","Les planètes"],1,"Elle étudie la composition et les transformations chimiques des aliments."]]}
+],
+"Contrôle qualité":[
+{title:"Introduction au contrôle qualité",body:`<p>Le contrôle qualité regroupe des vérifications destinées à déterminer si un produit respecte des critères et des spécifications définis.</p><p>Dans le secteur agroalimentaire, les contrôles peuvent porter sur les caractéristiques physiques, chimiques, microbiologiques et sensorielles d'un produit.</p><p>Une démarche rigoureuse comprend l'identification de l'échantillon, l'utilisation d'une méthode adaptée, l'enregistrement des résultats et leur comparaison aux critères applicables.</p><div class="formula">Résultat mesuré + critère de conformité → décision documentée</div>`,quiz:[["Le contrôle qualité sert à :",["Vérifier la conformité d'un produit","Changer son emballage uniquement","Remplacer toutes les analyses"],0,"Le contrôle qualité vérifie le respect des exigences définies."]]}
+],
+"Chimie générale":[
+{title:"Atomes, molécules et ions",body:`<p>Un atome est constitué d'un noyau (protons et neutrons) entouré d'électrons. Un élément chimique est caractérisé par son numéro atomique Z, égal au nombre de protons.</p><p>Une molécule est un assemblage électriquement neutre d'atomes liés entre eux. Un ion est une espèce qui porte une charge électrique : un cation est positif et un anion est négatif.</p>`,quiz:[["Un ion positif est appelé :",["Anion","Cation","Isotope"],1,"Un cation porte une charge positive."]]}
+],
+"Chimie organique":[
+{title:"Introduction à la chimie organique",body:`<p>La chimie organique étudie principalement les composés du carbone. Les hydrocarbures ne contiennent que du carbone et de l'hydrogène.</p><p>Les alcanes sont des hydrocarbures saturés à chaîne ouverte. Leur formule générale est CₙH₂ₙ₊₂.</p><div class="example"><b>Exemples :</b> méthane CH₄, éthane C₂H₆ et propane C₃H₈.</div>`,quiz:[["La formule générale des alcanes à chaîne ouverte est :",["CₙH₂ₙ","CₙH₂ₙ₊₂","CₙHₙ"],1,"Les alcanes acycliques ont pour formule CₙH₂ₙ₊₂."]]}
+],
+"Biologie":[
+{title:"Les niveaux d'organisation du vivant",body:`<p>Le vivant peut être étudié à plusieurs échelles : molécule, organite, cellule, tissu, organe, appareil ou système, organisme et écosystème.</p><p>La cellule constitue l'unité fondamentale de structure et de fonctionnement des êtres vivants.</p>`,quiz:[["L'unité fondamentale du vivant est :",["L'organe","La cellule","L'écosystème"],1,"La cellule est l'unité fondamentale du vivant."]]}
+],
+"Informatique":[
+{title:"Découvrir l'ordinateur",body:`<p>Un ordinateur est un appareil électronique qui reçoit des données, les traite selon des instructions, les stocke et produit des résultats.</p><p>Les composants matériels comprennent notamment le processeur, la mémoire vive, le stockage, l'écran et les périphériques. Les logiciels fournissent les instructions et les services utilisés par l'ordinateur.</p>`,quiz:[["Le processeur sert principalement à :",["Traiter les instructions","Afficher uniquement les images","Alimenter la batterie"],0,"Le processeur exécute les instructions et effectue les traitements."]]}
+]
+};
+
 const allSubjects=[];
-Object.entries(data).forEach(([level,subjects])=>{
-subjects.forEach(subject=>allSubjects.push({level,subject}));
-});
+Object.entries(data).forEach(([level,subjects])=>subjects.forEach(subject=>allSubjects.push({level,subject})));
 
 function renderSubjects(list){
-const area=document.getElementById("subjects");
-area.innerHTML="";
-list.forEach(item=>{
-const card=document.createElement("div");
-card.className="card subject";
-const title=document.createElement("h3");
-title.textContent=item.subject;
-const info=document.createElement("small");
-info.textContent=item.level;
-const btn=document.createElement("button");
-btn.textContent="Voir les ressources";
-btn.onclick=()=>showSubject(item.level,item.subject);
-card.append(title,info,btn);
-area.appendChild(card);
-});
+ const area=document.getElementById("subjects"); area.innerHTML="";
+ if(!list.length){area.innerHTML='<div class="empty">Aucune matière trouvée. Essaie un autre mot-clé.</div>';return;}
+ list.forEach(item=>{
+  const card=document.createElement("div");card.className="card subject";
+  const title=document.createElement("h3");title.textContent=item.subject;
+  const info=document.createElement("small");info.textContent=item.level;
+  const btn=document.createElement("button");btn.textContent="Ouvrir la matière";
+  btn.onclick=()=>showSubject(item.level,item.subject);
+  card.append(title,info,btn);area.appendChild(card);
+ });
 }
-
 function showLevel(level){
-document.getElementById("search").value="";
-renderSubjects(allSubjects.filter(x=>x.level===level));
-document.getElementById("matieres").scrollIntoView();
+ document.getElementById("search").value="";
+ renderSubjects(allSubjects.filter(x=>x.level===level));
+ document.getElementById("matieres").scrollIntoView();
 }
-
 function searchSubjects(){
-const q=document.getElementById("search").value.toLowerCase();
-renderSubjects(allSubjects.filter(x=>
-x.subject.toLowerCase().includes(q)||x.level.toLowerCase().includes(q)
-));
+ const q=document.getElementById("search").value.trim().toLocaleLowerCase("fr");
+ renderSubjects(allSubjects.filter(x=>x.subject.toLocaleLowerCase("fr").includes(q)||x.level.toLocaleLowerCase("fr").includes(q)));
 }
-
 function showSubject(level,subject){
-document.getElementById("detailTitle").textContent=subject+" — "+level;
-document.getElementById("detailDesc").textContent="Espace pédagogique consacré à "+subject+".";
-const resources=document.getElementById("resources");
-resources.innerHTML="";
-["Cours et leçons","Travaux dirigés","Exercices corrigés","Vidéos pédagogiques","Évaluations et QCM","Documents PDF"].forEach(name=>{
-const div=document.createElement("div");
-div.className="item";
-div.textContent="📘 "+name+" — Contenus à venir";
-resources.appendChild(div);
-});
-document.getElementById("details").classList.remove("hidden");
-document.getElementById("details").scrollIntoView();
+ document.getElementById("detailTitle").textContent=subject;
+ document.getElementById("detailLevel").textContent=level;
+ document.getElementById("detailDesc").textContent="Cours, notions essentielles et exercices pour progresser en "+subject+".";
+ const resources=document.getElementById("resources");const lessonArea=document.getElementById("lessonArea");
+ resources.innerHTML="";lessonArea.innerHTML="";
+ const content=lessons[subject] || null;
+ const items=[
+  ["📘","Cours et leçons",content?"Consulter les leçons disponibles.":"Espace prêt à recevoir les cours de cette matière."],
+  ["✍️","Exercices et TD",content?"S'entraîner avec les questions proposées.":"Les exercices seront ajoutés avec les leçons correspondantes."],
+  ["✅","QCM et auto-évaluation",content?"Répondre aux questions et vérifier les réponses.":"Les QCM seront ajoutés progressivement."]
+ ];
+ items.forEach((r,i)=>{const d=document.createElement("div");d.className="resource";d.innerHTML="<h3>"+r[0]+" "+r[1]+"</h3><p>"+r[2]+"</p>";resources.appendChild(d);});
+ if(content){
+  content.forEach((lesson,index)=>{
+   const article=document.createElement("article");article.className="lesson";
+   article.innerHTML="<h3>"+(index+1)+". "+lesson.title+"</h3>"+lesson.body;
+   if(lesson.quiz){
+    const quiz=document.createElement("div");quiz.innerHTML="<h4>📝 Vérifie ta compréhension</h4>";
+    lesson.quiz.forEach((q,qi)=>{
+     const block=document.createElement("div");block.className="question";
+     const question=document.createElement("p");question.innerHTML="<b>"+(qi+1)+". "+q[0]+"</b>";block.appendChild(question);
+     q[1].forEach((choice,ci)=>{
+      const label=document.createElement("label");const radio=document.createElement("input");radio.type="radio";radio.name="q_"+index+"_"+qi;radio.value=ci;
+      label.append(radio,document.createTextNode(" "+choice));block.appendChild(label);
+     });
+     const check=document.createElement("button");check.type="button";check.textContent="Vérifier";
+     const feedback=document.createElement("div");feedback.className="feedback";
+     check.onclick=()=>{const selected=block.querySelector('input[name="q_'+index+'_'+qi+'"]:checked');if(!selected){feedback.textContent="Choisis une réponse avant de vérifier.";feedback.style.color="#9a6700";return;}if(Number(selected.value)===q[2]){feedback.textContent="Bonne réponse ! "+q[3];feedback.style.color="#16713b";}else{feedback.textContent="Pas encore. "+q[3];feedback.style.color="#a33";}};
+     block.append(check,feedback);quiz.appendChild(block);
+    });
+    article.appendChild(quiz);
+   }
+   lessonArea.appendChild(article);
+  });
+ }else{
+  lessonArea.innerHTML='<div class="empty"><b>Cette rubrique est créée et accessible.</b><p>Le programme de cette matière est prêt à être enrichi avec des cours structurés, des exemples, des travaux dirigés et des corrections. Aucun cours fictif n’est affiché comme s’il était déjà disponible.</p></div>';
+ }
+ document.getElementById("details").classList.remove("hidden");
+ document.getElementById("details").scrollIntoView();
 }
-
-function closeDetails(){
-document.getElementById("details").classList.add("hidden");
-}
-
+function closeDetails(){document.getElementById("details").classList.add("hidden");}
 renderSubjects(allSubjects);
 </script>
 </body>
