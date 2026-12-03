@@ -1,0 +1,81 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FODESBY ACADEMY</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial,sans-serif;background:#f1f7fb;color:#18334d}
+header{background:#123b63;color:white;padding:28px 20px;text-align:center}
+header h1{margin:0;font-size:27px}
+header p{margin:10px 0 0;color:#d5e8f7}
+main{max-width:850px;margin:auto;padding:20px}
+.welcome{font-size:17px;line-height:1.6}
+.menu{display:grid;gap:13px;margin:20px 0}
+.menu button{border:0;border-radius:17px;padding:20px;text-align:left;font-size:20px;font-weight:bold;color:#173653;background:#dceefa;cursor:pointer}
+.menu button:nth-child(even){background:#d8f3ed}
+.menu button:active{transform:scale(.98)}
+.content{background:white;border-radius:18px;padding:20px;margin-top:20px;box-shadow:0 3px 12px #00000010}
+.content h2{margin-top:0}
+.chapter{display:block;width:100%;padding:15px;margin:10px 0;border:1px solid #d6e2eb;border-radius:12px;background:#f5f9fc;text-align:left;color:#173653;font-size:16px}
+.resource{padding:12px;background:#eef6fb;border-radius:10px;margin:10px 0}
+.back{background:#123b63;color:white;border:0;padding:12px 18px;border-radius:10px}
+footer{text-align:center;padding:25px;color:#60788c;font-size:13px}
+</style>
+</head>
+<body>
+<header>
+<h1>🎓 FODESBY ACADEMY</h1>
+<p>Apprendre aujourd'hui, réussir demain.</p>
+</header>
+<main>
+<div id="home">
+<p class="welcome">Bienvenue sur votre plateforme pédagogique. Choisissez une rubrique pour commencer votre apprentissage.</p>
+<div class="menu">
+<button onclick="openSection('Cours')">📖 Cours</button>
+<button onclick="openSection('TD')">✍️ TD</button>
+<button onclick="openSection('Vidéos')">▶️ Vidéos</button>
+<button onclick="openSection('Évaluations')">✅ Évaluations</button>
+<button onclick="openSection('Applications')">🧪 Applications</button>
+</div>
+<div class="content">
+<h2>📚 Choisir un chapitre</h2>
+<p>Sélectionnez un chapitre pour découvrir ses ressources.</p>
+<button class="chapter" onclick="openChapter('Ensembles, applications et raisonnement')">1. Ensembles, applications et raisonnement</button>
+<button class="chapter" onclick="openChapter('Algèbre')">2. Algèbre</button>
+<button class="chapter" onclick="openChapter('Analyse')">3. Analyse</button>
+<button class="chapter" onclick="openChapter('Probabilités')">4. Probabilités</button>
+</div>
+</div>
+<div id="details" class="content" hidden>
+<button class="back" onclick="goHome()">← Retour</button>
+<h2 id="sectionTitle"></h2>
+<p id="sectionDescription"></p>
+<div id="resources"></div>
+</div>
+</main>
+<footer>© 2026 FODESBY ACADEMY · Tous droits réservés</footer>
+<script>
+function openSection(name){
+document.getElementById('home').hidden=true;
+document.getElementById('details').hidden=false;
+document.getElementById('sectionTitle').textContent=name;
+document.getElementById('sectionDescription').textContent='Bienvenue dans la rubrique '+name+'. Les ressources pédagogiques seront ajoutées progressivement.';
+document.getElementById('resources').innerHTML='<div class="resource">📚 Chapitre 1 : Ensembles, applications et raisonnement</div><div class="resource">📚 Chapitre 2 : Algèbre</div><div class="resource">📚 Chapitre 3 : Analyse</div><p>Les contenus seront bientôt disponibles.</p>';
+}
+function openChapter(name){
+document.getElementById('home').hidden=true;
+document.getElementById('details').hidden=false;
+document.getElementById('sectionTitle').textContent=name;
+document.getElementById('sectionDescription').textContent='Ressources du chapitre : '+name;
+document.getElementById('resources').innerHTML='<div class="resource">📖 Cours : à ajouter</div><div class="resource">✍️ TD : à ajouter</div><div class="resource">▶️ Vidéos : à ajouter</div><div class="resource">✅ Évaluations : à ajouter</div>';
+}
+function goHome(){
+document.getElementById('details').hidden=true;
+document.getElementById('home').hidden=false;
+}
+</script>
+</body>
+</html>
