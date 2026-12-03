@@ -3,79 +3,195 @@
 <html lang="fr">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>FODESBY ACADEMY</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#14532d">
+<title>FODESBY DIGITAL ACADEMY</title>
 <style>
 *{box-sizing:border-box}
-body{margin:0;font-family:Arial,sans-serif;background:#f1f7fb;color:#18334d}
-header{background:#123b63;color:white;padding:28px 20px;text-align:center}
+body{margin:0;font-family:Arial,sans-serif;background:#f4f8f5;color:#18352a}
+header{background:#14532d;color:white;padding:27px 18px;text-align:center}
 header h1{margin:0;font-size:27px}
-header p{margin:10px 0 0;color:#d5e8f7}
-main{max-width:850px;margin:auto;padding:20px}
-.welcome{font-size:17px;line-height:1.6}
-.menu{display:grid;gap:13px;margin:20px 0}
-.menu button{border:0;border-radius:17px;padding:20px;text-align:left;font-size:20px;font-weight:bold;color:#173653;background:#dceefa;cursor:pointer}
-.menu button:nth-child(even){background:#d8f3ed}
-.menu button:active{transform:scale(.98)}
-.content{background:white;border-radius:18px;padding:20px;margin-top:20px;box-shadow:0 3px 12px #00000010}
-.content h2{margin-top:0}
-.chapter{display:block;width:100%;padding:15px;margin:10px 0;border:1px solid #d6e2eb;border-radius:12px;background:#f5f9fc;text-align:left;color:#173653;font-size:16px}
-.resource{padding:12px;background:#eef6fb;border-radius:10px;margin:10px 0}
-.back{background:#123b63;color:white;border:0;padding:12px 18px;border-radius:10px}
-footer{text-align:center;padding:25px;color:#60788c;font-size:13px}
+header p{margin:12px 0 0;color:#d1fae5}
+nav{background:#fff;padding:12px;display:flex;gap:9px;overflow-x:auto;position:sticky;top:0;z-index:5;border-bottom:1px solid #ddd}
+nav a{color:#14532d;text-decoration:none;font-weight:bold;white-space:nowrap;padding:8px}
+main{max-width:1000px;margin:auto;padding:20px}
+.welcome{background:#e1f2e6;padding:23px;border-radius:16px;margin-bottom:22px}
+h2{color:#14532d}
+.search{width:100%;padding:15px;border:1px solid #cbd5ce;border-radius:12px;font-size:16px;margin:10px 0 22px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:13px}
+.card{background:white;padding:18px;border-radius:14px;border:1px solid #e1e9e3;box-shadow:0 2px 7px #00000008}
+.card h3{margin:5px 0;color:#14532d}
+button{background:#19834a;color:white;border:0;border-radius:10px;padding:12px 15px;font-weight:bold;font-size:14px;cursor:pointer}
+button:hover{background:#14532d}
+.level button,.subject button{width:100%;text-align:left;background:#e6f4e9;color:#14532d;margin-top:8px}
+section{margin:32px 0}
+.panel{background:white;padding:20px;border-radius:16px;margin-top:15px}
+.hidden{display:none}
+.item{padding:12px;border-bottom:1px solid #e5e7eb}
+.item:last-child{border:0}
+footer{background:#14532d;color:white;text-align:center;padding:25px;margin-top:40px}
+small{color:#64756a}
+a{color:#19834a}
 </style>
 </head>
 <body>
+
 <header>
-<h1>🎓 FODESBY ACADEMY</h1>
-<p>Apprendre aujourd'hui, réussir demain.</p>
+<h1>🎓 FODESBY DIGITAL ACADEMY</h1>
+<p>L'excellence éducative à portée de clic.</p>
+<p>Apprendre • Comprendre • Réussir</p>
 </header>
+
+<nav>
+<a href="#accueil">Accueil</a>
+<a href="#niveaux">Formations</a>
+<a href="#matieres">Matières</a>
+<a href="#bibliotheque">Bibliothèque</a>
+<a href="#evaluations">Évaluations</a>
+<a href="#contact">Contact</a>
+</nav>
+
 <main>
-<div id="home">
-<p class="welcome">Bienvenue sur votre plateforme pédagogique. Choisissez une rubrique pour commencer votre apprentissage.</p>
-<div class="menu">
-<button onclick="openSection('Cours')">📖 Cours</button>
-<button onclick="openSection('TD')">✍️ TD</button>
-<button onclick="openSection('Vidéos')">▶️ Vidéos</button>
-<button onclick="openSection('Évaluations')">✅ Évaluations</button>
-<button onclick="openSection('Applications')">🧪 Applications</button>
+<section id="accueil" class="welcome">
+<h2>Bienvenue à FODESBY DIGITAL ACADEMY !</h2>
+<p>Une plateforme éducative pour apprendre, progresser et réussir du primaire à l'université et en formation professionnelle.</p>
+<strong>Le savoir accessible à tous.</strong>
+</section>
+
+<section id="niveaux">
+<h2>📚 Nos espaces de formation</h2>
+<div class="grid">
+<div class="card level"><h3>🎒 Primaire</h3><p>Apprentissage fondamental.</p><button onclick="showLevel('Primaire')">Découvrir</button></div>
+<div class="card level"><h3>📘 Collège</h3><p>Enseignement général.</p><button onclick="showLevel('Collège')">Découvrir</button></div>
+<div class="card level"><h3>🎓 Lycée</h3><p>Préparation au baccalauréat.</p><button onclick="showLevel('Lycée')">Découvrir</button></div>
+<div class="card level"><h3>🏛️ Université</h3><p>Études supérieures.</p><button onclick="showLevel('Université')">Découvrir</button></div>
+<div class="card level"><h3>🛠️ Formation professionnelle</h3><p>Compétences et métiers.</p><button onclick="showLevel('Formation professionnelle')">Découvrir</button></div>
 </div>
-<div class="content">
-<h2>📚 Choisir un chapitre</h2>
-<p>Sélectionnez un chapitre pour découvrir ses ressources.</p>
-<button class="chapter" onclick="openChapter('Ensembles, applications et raisonnement')">1. Ensembles, applications et raisonnement</button>
-<button class="chapter" onclick="openChapter('Algèbre')">2. Algèbre</button>
-<button class="chapter" onclick="openChapter('Analyse')">3. Analyse</button>
-<button class="chapter" onclick="openChapter('Probabilités')">4. Probabilités</button>
-</div>
-</div>
-<div id="details" class="content" hidden>
-<button class="back" onclick="goHome()">← Retour</button>
-<h2 id="sectionTitle"></h2>
-<p id="sectionDescription"></p>
+</section>
+
+<section id="matieres">
+<h2>🔬 Explorer les matières</h2>
+<input class="search" id="search" placeholder="Rechercher une matière..." oninput="searchSubjects()">
+<div id="subjects" class="grid"></div>
+</section>
+
+<section id="details" class="panel hidden">
+<button onclick="closeDetails()">← Retour</button>
+<h2 id="detailTitle"></h2>
+<p id="detailDesc"></p>
 <div id="resources"></div>
+</section>
+
+<section id="bibliotheque">
+<h2>📚 Bibliothèque numérique</h2>
+<div class="grid">
+<div class="card"><h3>📄 Cours PDF</h3><p>Fiches et supports pédagogiques.</p></div>
+<div class="card"><h3>✍️ Travaux dirigés</h3><p>Exercices et applications.</p></div>
+<div class="card"><h3>📖 Corrections</h3><p>Solutions et méthodes détaillées.</p></div>
 </div>
+<p><small>Les documents seront ajoutés progressivement.</small></p>
+</section>
+
+<section id="videos">
+<h2>🎬 Vidéothèque</h2>
+<div class="panel">Des vidéos de cours et des explications seront publiées progressivement.</div>
+</section>
+
+<section id="evaluations">
+<h2>✅ Évaluations et QCM</h2>
+<div class="grid">
+<div class="card"><h3>QCM</h3><p>Entraînement interactif.</p></div>
+<div class="card"><h3>Examens blancs</h3><p>Préparation aux examens.</p></div>
+<div class="card"><h3>Auto-évaluation</h3><p>Tester ses connaissances.</p></div>
+</div>
+</section>
+
+<section id="applications">
+<h2>🧪 Applications pédagogiques</h2>
+<div class="panel">Outils scientifiques, calculateurs et simulations seront progressivement intégrés.</div>
+</section>
+
+<section id="contact">
+<h2>📩 Contact</h2>
+<div class="panel">
+<p><strong>FODESBY DIGITAL ACADEMY</strong></p>
+<p>Une initiative dédiée à l'excellence éducative.</p>
+<p>Contact : informations à compléter.</p>
+</div>
+</section>
 </main>
-<footer>© 2026 FODESBY ACADEMY · Tous droits réservés</footer>
+
+<footer>
+<strong>FODESBY DIGITAL ACADEMY</strong>
+<p>L'excellence éducative à portée de clic.</p>
+<small>© 2026 FODESBY DIGITAL ACADEMY</small>
+</footer>
+
 <script>
-function openSection(name){
-document.getElementById('home').hidden=true;
-document.getElementById('details').hidden=false;
-document.getElementById('sectionTitle').textContent=name;
-document.getElementById('sectionDescription').textContent='Bienvenue dans la rubrique '+name+'. Les ressources pédagogiques seront ajoutées progressivement.';
-document.getElementById('resources').innerHTML='<div class="resource">📚 Chapitre 1 : Ensembles, applications et raisonnement</div><div class="resource">📚 Chapitre 2 : Algèbre</div><div class="resource">📚 Chapitre 3 : Analyse</div><p>Les contenus seront bientôt disponibles.</p>';
+const data={
+"Primaire":["Lecture et écriture","Mathématiques","Sciences d'observation","Français","Histoire","Géographie","Éducation civique","Anglais"],
+"Collège":["Mathématiques","Physique-Chimie","SVT","Français","Anglais","Histoire-Géographie","Éducation civique","Informatique","Technologie"],
+"Lycée":["Mathématiques","Physique","Chimie","Biologie","Français","Anglais","Philosophie","Histoire-Géographie","Économie","Informatique"],
+"Université":["Mathématiques","Physique","Chimie générale","Chimie organique","Chimie analytique","Chimie alimentaire","Contrôle qualité","Biologie","Biochimie","Informatique","Droit","Économie","Gestion","Agronomie","Génie civil","Sciences de l'environnement","Lettres","Sociologie"],
+"Formation professionnelle":["Informatique","Électricité","Électronique","Maintenance","Agriculture","Transformation agroalimentaire","Entrepreneuriat","Comptabilité","Gestion","Techniques de laboratoire","Bureautique","Communication"]
+};
+
+const allSubjects=[];
+Object.entries(data).forEach(([level,subjects])=>{
+subjects.forEach(subject=>allSubjects.push({level,subject}));
+});
+
+function renderSubjects(list){
+const area=document.getElementById("subjects");
+area.innerHTML="";
+list.forEach(item=>{
+const card=document.createElement("div");
+card.className="card subject";
+const title=document.createElement("h3");
+title.textContent=item.subject;
+const info=document.createElement("small");
+info.textContent=item.level;
+const btn=document.createElement("button");
+btn.textContent="Voir les ressources";
+btn.onclick=()=>showSubject(item.level,item.subject);
+card.append(title,info,btn);
+area.appendChild(card);
+});
 }
-function openChapter(name){
-document.getElementById('home').hidden=true;
-document.getElementById('details').hidden=false;
-document.getElementById('sectionTitle').textContent=name;
-document.getElementById('sectionDescription').textContent='Ressources du chapitre : '+name;
-document.getElementById('resources').innerHTML='<div class="resource">📖 Cours : à ajouter</div><div class="resource">✍️ TD : à ajouter</div><div class="resource">▶️ Vidéos : à ajouter</div><div class="resource">✅ Évaluations : à ajouter</div>';
+
+function showLevel(level){
+document.getElementById("search").value="";
+renderSubjects(allSubjects.filter(x=>x.level===level));
+document.getElementById("matieres").scrollIntoView();
 }
-function goHome(){
-document.getElementById('details').hidden=true;
-document.getElementById('home').hidden=false;
+
+function searchSubjects(){
+const q=document.getElementById("search").value.toLowerCase();
+renderSubjects(allSubjects.filter(x=>
+x.subject.toLowerCase().includes(q)||x.level.toLowerCase().includes(q)
+));
 }
+
+function showSubject(level,subject){
+document.getElementById("detailTitle").textContent=subject+" — "+level;
+document.getElementById("detailDesc").textContent="Espace pédagogique consacré à "+subject+".";
+const resources=document.getElementById("resources");
+resources.innerHTML="";
+["Cours et leçons","Travaux dirigés","Exercices corrigés","Vidéos pédagogiques","Évaluations et QCM","Documents PDF"].forEach(name=>{
+const div=document.createElement("div");
+div.className="item";
+div.textContent="📘 "+name+" — Contenus à venir";
+resources.appendChild(div);
+});
+document.getElementById("details").classList.remove("hidden");
+document.getElementById("details").scrollIntoView();
+}
+
+function closeDetails(){
+document.getElementById("details").classList.add("hidden");
+}
+
+renderSubjects(allSubjects);
 </script>
 </body>
 </html>
